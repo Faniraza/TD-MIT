@@ -1,0 +1,16 @@
+VARIABLES
+    note1   REEL
+    note2   REEL
+    coef1   REEL
+    coef2   REEL
+    moyenne REEL
+
+DEBUT
+    LIRE note1
+    LIRE coef1
+    LIRE note2
+    LIRE coef2
+    moyenne <- (note1 + note2) / (coef1 + coef2)
+    AFFICHER "La moyenne est "
+    AFFICHER moyenne
+FIN

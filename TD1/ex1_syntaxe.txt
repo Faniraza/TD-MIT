@@ -1,0 +1,16 @@
+VARIABLES
+    n   REEL
+
+DEBUT
+    AFFICHER "Entrer un nombre : "
+    LIRE n
+    SI (n < 0) ALORS
+        AFFICHER "C'est un nombre negatif"
+    FIN_SI
+    SI (n > 0) ALORS
+        AFFICHER "C'est un nombre positif"
+    FIN_SI
+    SI (n == 0) ALORS
+        AFFICHER "le nombre est nul"
+    FIN_SI
+FIN

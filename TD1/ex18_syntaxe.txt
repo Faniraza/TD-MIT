@@ -1,0 +1,16 @@
+VARIABLES
+    a   REEL
+    b   REEL
+    r   REEL
+
+DEBUT
+    LIRE a
+    LIRE b
+    TANT_QUE (b != 0) ALORS
+        r <- a % b
+        a <- b
+        b <- r
+    FIN TANT QUE
+    AFFICHER "PGCD = "
+    AFFICHER a
+FIN

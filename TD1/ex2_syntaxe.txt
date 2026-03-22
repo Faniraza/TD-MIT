@@ -1,0 +1,19 @@
+VARIABLES
+    n1  REEL
+    n2  REEL
+
+DEBUT
+    AFFICHER "Entrer le premier nombre : "
+    LIRE n1
+    AFFICHER "Entrer le deuxieme nombre : "
+    LIRE n2
+    SI ((n1 * n2) < 0) ALORS
+        AFFICHER "La produit de ces deux nombres est negatif"
+    FIN_SI
+    SI ((n1 * n2) > 0) ALORS
+        AFFICHER "La produit de ces deux nombres est positif"
+    FIN_SI
+    SI ((n1 * n2) == 0) ALORS
+        AFFICHER "La produit ce ces deux nombres est nul"
+    FIN_SI
+FIN

@@ -1,0 +1,24 @@
+VARIABLES
+    i       REEL
+    n       REEL
+    premier REEL
+
+DEBUT
+    LIRE n
+    premier <- 1
+    SI (n < 2) ALORS
+        premier <- 0
+    FIN_SI
+    POUR (i <- 2, i <= sqrt(n), i <- i + 1) ALORS
+        SI ((n % i) == 0) ALORS
+            premier <- 0
+        FIN_SI
+    FINPOUR
+    SI (premier == 1) ALORS
+        AFFICHER n
+        AFFICHER " est un nombre premier"
+    SINON
+        AFFICHER n
+        AFFICHER " n'est pas un nombre premier"
+    FIN_SI
+FIN

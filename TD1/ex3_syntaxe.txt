@@ -1,0 +1,40 @@
+VARIABLES
+    tmp REEL
+    a   REEL
+    b   REEL
+    c   REEL
+
+DEBUT
+    a <- -8
+    b <- 4
+    c <- 10
+    AFFICHER "Nos Variables : "
+    AFFICHER "A : "
+    AFFICHER a
+    AFFICHER "B : "
+    AFFICHER b
+    tmp <- a
+    a   <- b
+    b   <- tmp
+    AFFICHER "On a echanger les valeurs de deux varibles A et B, donc maintenant on a : "
+    AFFICHER "A = "
+    AFFICHER a
+    AFFICHER "B = "
+    AFFICHER b
+    AFFICHER "Puis on va echanger trois valeurs de A, B et C, avec C"
+    AFFICHER "C : "
+    AFFICHER c
+    a   <- -8
+    b   <- 4
+    tmp <- a
+    a   <- b
+    b   <- c
+    c   <- tmp
+    AFFICHER "Maintenant on a : "
+    AFFICHER "A = "
+    AFFICHER a
+    AFFICHER "B = "
+    AFFICHER b
+    AFFICHER "C = "
+    AFFICHER c
+FIN

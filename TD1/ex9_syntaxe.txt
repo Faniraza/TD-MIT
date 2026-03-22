@@ -1,0 +1,16 @@
+VARIABLES
+    n   REEL
+    i   REEL
+
+DEBUT
+    i <- 1
+    AFFICHER "Entrer la valeur de n : "
+    LIRE n
+    AFFICHER "Voici les nombres pairs compris entre 1 a N : "
+    POUR (i <- 1, i <= n, i <- i + 1) ALORS
+        SI (i % 2 == 0) ALORS
+            AFFICHER i
+            AFFICHER " "
+        FIN_SI
+    FINPOUR
+FIN

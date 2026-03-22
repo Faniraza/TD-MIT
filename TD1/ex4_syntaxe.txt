@@ -1,0 +1,16 @@
+VARIABLES
+    note1   REEL
+    note2   REEL
+    somme   REEL
+    moyenne REEL
+
+DEBUT
+    LIRE note1
+    LIRE note2
+    somme   <- note1 + note2
+    AFFICHER "La somme des deux notes est "
+    AFFICHER somme
+    moyenne <- somme / 2
+    AFFICHER "La moyenne des deux notes est "
+    AFFICHER moyenne
+FIN

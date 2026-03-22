@@ -1,0 +1,102 @@
+VARIABLES
+    T       LISTE
+    TPOS    LISTE
+    TNEG    LISTE
+    i       REEL
+    j       REEL
+    n       REEL
+    somme   REEL
+    max     REEL
+    index_max REEL
+    npos    REEL
+    nneg    REEL
+    temp    REEL
+
+DEBUT
+
+    // Saisie du tableau
+    somme <- 0
+    i     <- 0
+    LIRE n
+    TANT_QUE (n > 50) ALORS
+        AFFICHER "Entrer n (max = 50) : "
+        LIRE n
+    FIN TANT QUE
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        AFFICHER "Entrer l'element "
+        AFFICHER i
+        AFFICHER " : "
+        LIRE T[i]
+        somme <- somme + T[i]
+    FINPOUR
+
+    // Exercice 1 : somme des elements
+    AFFICHER "La somme des elements du tableau : "
+    AFFICHER somme
+
+    // Exercice 2 : maximum et son index
+    max       <- T[0]
+    index_max <- 0
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        SI (T[i] > max) ALORS
+            max       <- T[i]
+            index_max <- i
+        FIN_SI
+    FINPOUR
+    AFFICHER "Le maximum est : "
+    AFFICHER max
+    AFFICHER "L'index du max est : "
+    AFFICHER index_max
+
+    // Exercice 3 : supprimer les 0 et tasser
+    j <- 0
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        SI (T[i] != 0) ALORS
+            T[j] <- T[i]
+            j    <- j + 1
+        FIN_SI
+    FINPOUR
+    n <- j
+    AFFICHER "Tableau sans les 0 : "
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        AFFICHER T[i]
+        AFFICHER " "
+    FINPOUR
+
+    // Exercice 4 : separer positifs (TPOS) et negatifs (TNEG)
+    npos <- 0
+    nneg <- 0
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        SI (T[i] > 0) ALORS
+            TPOS[npos] <- T[i]
+            npos       <- npos + 1
+        FIN_SI
+        SI (T[i] < 0) ALORS
+            TNEG[nneg] <- T[i]
+            nneg       <- nneg + 1
+        FIN_SI
+    FINPOUR
+    AFFICHER "TPOS : "
+    POUR (i <- 0, i <= npos - 1, i <- i + 1) ALORS
+        AFFICHER TPOS[i]
+        AFFICHER " "
+    FINPOUR
+    AFFICHER "TNEG : "
+    POUR (i <- 0, i <= nneg - 1, i <- i + 1) ALORS
+        AFFICHER TNEG[i]
+        AFFICHER " "
+    FINPOUR
+
+    // Exercice 5 : inverser le tableau en place
+    POUR (i <- 0, i <= (n / 2) - 1, i <- i + 1) ALORS
+        temp         <- T[i]
+        T[i]         <- T[n - 1 - i]
+        T[n - 1 - i] <- temp
+    FINPOUR
+    AFFICHER "Tableau inverse : "
+    POUR (i <- 0, i <= n - 1, i <- i + 1) ALORS
+        AFFICHER T[i]
+        AFFICHER " "
+    FINPOUR
+
+FIN

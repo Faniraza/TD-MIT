@@ -1,0 +1,16 @@
+VARIABLES
+    n     REEL
+    i     REEL
+    total REEL
+
+DEBUT
+    i     <- 1
+    total <- 0
+    AFFICHER "Entrer la valeur de n : "
+    LIRE n
+    POUR (i <- 1, i <= n, i <- i + 1) ALORS
+        total <- total + i
+    FINPOUR
+    AFFICHER "La somme des n premiers nombre est : "
+    AFFICHER total
+FIN

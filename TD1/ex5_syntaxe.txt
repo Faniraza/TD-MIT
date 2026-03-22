@@ -1,0 +1,37 @@
+VARIABLES
+    a       REEL
+    b       REEL
+    c       REEL
+    delta   REEL
+    r_delta REEL
+    x1      REEL
+    x2      REEL
+
+DEBUT
+    AFFICHER "On veut resoudre une equation de type Ax^2+Bx+C = 0"
+    LIRE a
+    LIRE b
+    LIRE c
+    delta <- pow(b, 2) - (4*a*c)
+    AFFICHER "Delta = "
+    AFFICHER delta
+    SI (delta == 0) ALORS
+        AFFICHER "Delta = 0; Donc a qu'une solution x"
+        x1 <- (-b)/(2*a)
+        AFFICHER "x' = x'' = "
+        AFFICHER x1
+    FIN_SI
+    SI (delta < 0) ALORS
+        AFFICHER "Delta < 0; Alors on a pas de solution"
+    FIN_SI
+    SI (delta > 0) ALORS
+        AFFICHER "Delta > 0; Donc on a deux solution x' et x''"
+        r_delta <- sqrt(delta)
+        x1      <- (r_delta - pow(b,2))/(2*a)
+        x2      <- (r_delta + pow(b,2))/(2*a)
+        AFFICHER "x' = "
+        AFFICHER x1
+        AFFICHER "x'' = "
+        AFFICHER x2
+    FIN_SI
+FIN

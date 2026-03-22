@@ -1,0 +1,16 @@
+VARIABLES
+    n     REEL
+    i     REEL
+    total REEL
+
+DEBUT
+    i     <- 0
+    total <- 0
+    AFFICHER "Entrer la valeur de n : "
+    LIRE n
+    POUR (i <- 0, i <= n, i <- i + 1) ALORS
+        total <- total + pow(10, i)
+    FINPOUR
+    AFFICHER "la somme s=1 + 10 + 10^2+ ....+ 10^N est : "
+    AFFICHER total
+FIN
